@@ -1,3 +1,18 @@
-### 参加登録
+参加登録
+-------
+
 * [本編](http://osaka-vim.connpass.com/event/6491/)
 * [懇親会](http://osaka-vim.connpass.com/event/6548/)
+
+参加者の声
+---------
+* @iyuuya: hoge
+
+KPT
+---
+
+### Keep
+* 
+### Problem
+* 
+### Try
