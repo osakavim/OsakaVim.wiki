@@ -6,7 +6,7 @@
 
 参加者の声
 ---------
-* @iyuuya: hoge
+* [@iyuuya](https://twitter.com/iyuuya/): hoge
 
 KPT
 ---
