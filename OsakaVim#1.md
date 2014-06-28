@@ -10,12 +10,14 @@
 * [@bouzuya](https://twitter.com/bouzuya/): Vim 卒業できました！
 * [@Flast](https://twitter.com/Flast_RO/): http://ftp2.jp.vim.org/ 使ってる人少なくて悲しいです
 * [@kozo2](https://twitter.com/kozo2/): もり上がってて成功じゃないでしょうか。and 遅刻してすみませんでした。
+* [@thinca](https://twitter.com/thinca): ライブコーディングで [quickmemo.vim](https://github.com/thinca/vim-quickmemo) ってのを作りました。名前はその場で考えたのですごい適当です。いったい何が quick なのかわからん。
 
 KPT
 ---
 
 ### Keep
 * 開催すること
+* わいわい交流
 
 ### Problem
 * 案内が雑(いや十分親切かと)
