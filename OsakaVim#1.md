@@ -7,6 +7,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): 土下座
+* [@bouzuya](https://twitter.com/bouzuya/): Vim 卒業できました！
 
 KPT
 ---
