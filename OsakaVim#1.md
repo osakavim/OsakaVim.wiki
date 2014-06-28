@@ -13,6 +13,7 @@
 * [@thinca](https://twitter.com/thinca): ライブコーディングで [quickmemo.vim](https://github.com/thinca/vim-quickmemo) ってのを作りました。名前はその場で考えたのですごい適当です。いったい何が quick なのかわからん。
 * [@itchyny](https://twitter.com/itchyny): たのしかったです。
 * [@haya14busa](https://twitter.com/haya14busa): 発表が雑すぎたのでちゃんとやるなら用意すればよかったと反省。でもとても楽しくてよかった
+* [@c0hama](https://twitter.com/c0hama): 止まっていたプラグイン開発を再開させられました。
 
 
 KPT
