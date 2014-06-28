@@ -26,4 +26,3 @@ KPT
 
 ### Try
 * Ustream等での配信環境を整える
-* mattnさんに来てもらう
