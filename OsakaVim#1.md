@@ -6,7 +6,7 @@
 
 参加者の声
 ---------
-* [@iyuuya](https://twitter.com/iyuuya/): hoge
+* [@iyuuya](https://twitter.com/iyuuya/): 土下座
 
 KPT
 ---
