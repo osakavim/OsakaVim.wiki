@@ -8,6 +8,7 @@
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): 土下座
 * [@bouzuya](https://twitter.com/bouzuya/): Vim 卒業できました！
+* [@Flast](https://twitter.com/Flast_RO/): http://ftp2.jp.vim.org/ 使ってる人少なくて悲しいです
 
 KPT
 ---
