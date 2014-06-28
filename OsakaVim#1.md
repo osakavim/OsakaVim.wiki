@@ -14,6 +14,7 @@
 * [@itchyny](https://twitter.com/itchyny): たのしかったです。
 * [@haya14busa](https://twitter.com/haya14busa): 発表が雑すぎたのでちゃんとやるなら用意すればよかったと反省。でもとても楽しくてよかった
 * [@c0hama](https://twitter.com/c0hama): 止まっていたプラグイン開発を再開させられました。
+* [@LeafCage](https://twitter.com/LeafCage): 遅れて申し訳ありません。またしてもオレオレライブラリ管理ツールを作成していました。
 
 
 KPT
@@ -26,6 +27,7 @@ KPT
 ### Problem
 * 案内が雑(いや十分親切かと)
 * 会場の開場時間微妙?
+* 御堂筋線の本町からだと結構歩くことになるので注意喚起必要？
 
 ### Try
 * Ustream等での配信環境を整える
