@@ -12,6 +12,8 @@
 * [@kozo2](https://twitter.com/kozo2/): 盛り上がってて成功じゃないでしょうか。遅刻してすみませんでした。
 * [@thinca](https://twitter.com/thinca): ライブコーディングで [quickmemo.vim](https://github.com/thinca/vim-quickmemo) ってのを作りました。名前はその場で考えたのですごい適当です。いったい何が quick なのかわからん。
 * [@itchyny](https://twitter.com/itchyny): たのしかったです。
+* [@haya14busa](https://twitter.com/haya14busa): 発表が雑すぎたのでちゃんとやるなら用意すればよかったと反省。でもとても楽しくてよかった
+
 
 KPT
 ---
