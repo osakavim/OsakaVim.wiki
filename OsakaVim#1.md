@@ -19,5 +19,5 @@ KPT
 * 会場の開場時間微妙?
 
 ### Try
-* Ustream
+* Ustream等での配信環境を整える
 * 
