@@ -15,6 +15,7 @@
 * [@haya14busa](https://twitter.com/haya14busa): 発表が雑すぎたのでちゃんとやるなら用意すればよかったと反省。でもとても楽しくてよかった
 * [@c0hama](https://twitter.com/c0hama): 止まっていたプラグイン開発を再開させられました。
 * [@LeafCage](https://twitter.com/LeafCage): 遅れて申し訳ありません。またしてもオレオレライブラリ管理ツールを作成していました。
+* [@lisia__](https://twitter.com/lisia__): 終始良い雰囲気で良かったと思います。フリータイムの発表は得るものが多かったです。次回も期待！
 
 
 KPT
@@ -23,6 +24,7 @@ KPT
 ### Keep
 * 開催すること
 * わいわい交流
+
 
 ### Problem
 * 案内が雑(いや十分親切かと)
