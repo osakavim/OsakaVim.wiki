@@ -16,6 +16,7 @@
 * [@c0hama](https://twitter.com/c0hama): 止まっていたプラグイン開発を再開させられました。
 * [@LeafCage](https://twitter.com/LeafCage): 遅れて申し訳ありません。またしてもオレオレライブラリ管理ツールを作成していました。
 * [@lisia__](https://twitter.com/lisia__): 終始良い雰囲気で良かったと思います。フリータイムの発表は得るものが多かったです。次回も期待！
+* [@koturn](https://twitter.com/koturn): 普段、周りにVimについて話ができる人がいないので、楽しかったです。
 
 
 KPT
