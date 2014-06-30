@@ -35,3 +35,9 @@ KPT
 ### Try
 * Ustream等での配信環境を整える
 * 発表者の募集(発表したい人が結構多いイメージだった)
+
+Report
+------
+
+- [osaka.vim #1 に参加した - 15 min/d](http://bouzuya.hatenablog.com/entry/2014/06/28/225532)
+- [Title: Osaka.vim #1参加しました。 - プログラムモグモグ](http://itchyny.hatenablog.com/entry/2014/06/28/205138)
