@@ -44,3 +44,5 @@ Report
 - [Osaka.vim に行ってきたよ - 反省はしても後悔はしない](http://cohama.hateblo.jp/entry/2014/06/30/225836)
 - [Osaka.vim #1 開催したのでレポート](http://d.hatena.ne.jp/iyuuya/20140630/1404145985)
 - [Osaka.vim #1に参加した話 - lisia's diary](http://lisia.hatenadiary.jp/entry/2014/06/30/221038)
+
+- ライブコーディングの成果物 : https://github.com/thinca/vim-quickmemo
