@@ -5,7 +5,7 @@
 
 参加者の声
 ---------
-* [@iyuuya](https://twitter.com/iyuuya/): Vim! Vim!
+* [@iyuuya](https://twitter.com/iyuuya/): gdgd :dogeza:
 
 KPT
 ---
@@ -22,4 +22,4 @@ KPT
 Report
 ------
 
-*
+* 
