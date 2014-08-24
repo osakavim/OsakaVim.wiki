@@ -7,6 +7,7 @@
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): gdgd :dogeza:
 * [@emanon001](https://twitter.com/emanon001/): はぁ〜、Vim かわいい
+* [@koturn](https://twitter.com/koturn): 勉強になりました～．とても楽しかった！Kinesissすごい！
 
 KPT
 ---
