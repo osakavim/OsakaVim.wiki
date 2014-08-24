@@ -11,6 +11,7 @@
 * [@murajun1978](https://twitter.com/murajun1978): めっちゃ楽しかったです！ 今更ですが、Vim Tutoriaやってみますねー:smile:
 * [@lisia__](https://twitter.com/lisia__):相変わらず良い雰囲気。ほんと楽しかった！次回Kinesis勢が増えるのか！？乞うご期待。
 * [@haya14busa](https://twitter.com/haya14busa): Vim教えるの難しい。ちゃんと時間作ってなんか発表すればよかった...
+* [@termoshtt](https://twitter.com/termoshtt): 別分野の人との交流たのしい。当日つまった所をその場で誰かに聞けるのがすばらしい。
 
 KPT
 ---
@@ -20,11 +21,12 @@ KPT
 * 雰囲気
 
 ### Problem
-* 
+*
 
 ### Try
 * 配信環境
 * 名札導入したら便利かも(交流とか名前覚えるのに)
+* vimrc or/and vim plugin読書会的な事をしてみてはどうでしょう？
 
 Report
 ------
