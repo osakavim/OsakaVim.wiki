@@ -6,7 +6,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): gdgd :dogeza:
-* [@emanon001](https://twitter.com/emanon001/): はぁ〜、Vim かわいい
+* [@emanon001](https://twitter.com/emanon001/): はぁ〜、Vim かわいい……(もくもくタイムが長いので、最初に何をやるのか、最後に成果発表を行なうともっと交流深まるかもしれません。)
 * [@koturn](https://twitter.com/koturn): 勉強になりました～．とても楽しかった！Kinesissすごい！
 * [@murajun1978](https://twitter.com/murajun1978): めっちゃ楽しかったです！ 今更ですが、Vim Tutoriaやってみますねー:smile:
 * [@lisia__](https://twitter.com/lisia__):相変わらず良い雰囲気。ほんと楽しかった！次回Kinesis勢が増えるのか！？乞うご期待。
