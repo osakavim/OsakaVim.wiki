@@ -33,3 +33,4 @@ Report
 ------
 
 * [Osaka.vim #2に参加したよーヘ(^o^)ノ](http://murajun1978.hatenadiary.com/)
+* [Osaka.vim #2に参加した話](http://lisia.hatenadiary.jp/entry/2014/09/06/182130)
