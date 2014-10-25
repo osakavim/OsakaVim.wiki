@@ -7,6 +7,7 @@
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): hogehoge
 * [@haya14busa](https://twitter.com/haya14busa/): 今回はひたすらもくもくして最低限の進捗はでてよさでした。次回とか余裕があればなにか発表とかもできたらなーと思います。
+* [@LeafCage](https://twitter.com/LeafCage/): 何度もお手洗いに行ってせわしなくて申し訳ありませんでした。VimConfまでに出来ると言ったけど、果たして間に合うのかなーアレ。
 
 
 KPT
