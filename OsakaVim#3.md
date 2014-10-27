@@ -10,7 +10,7 @@
 * [@LeafCage](https://twitter.com/LeafCage/): 何度もお手洗いに行ってせわしなくて申し訳ありませんでした。VimConfまでに出来ると言ったけど、果たして間に合うのかなーアレ。
 * [@alarky1](https://twitter.com/alarky1/): もくもく集中できました。次回までにプラグイン作れるようになっておきたい
 * [@termoshtt](https://twitter.com/termoshtt/): 遅れたためにキネシス分解現場に立会えなかったのが悔まれる。
-
+* [@lisia__](https://twitter.com/lisia__/): 久々のVim活でした。一人じゃ誘惑に負けるので、やはりもくもく会は良いですね。少しですが、進捗出て良かったです。
 
 KPT
 ---
@@ -25,9 +25,10 @@ KPT
 * コンセントの長さが足りなかった。
 
 ### Try
-* 
+* 自己紹介の後ぐらいに、前回のKPTの振り返りみたいな時間どうでしょうか
 
 Report
 ------
 
 * [example](http://example.com/url/)
+* [Osaka.vim #3に参加した話](http://lisia.hatenadiary.jp/entry/2014/10/26/120740)
