@@ -5,7 +5,7 @@
 
 参加者の声
 ---------
-* [@iyuuya](https://twitter.com/iyuuya/): hogehoge
+* [@iyuuya](https://twitter.com/iyuuya/): 次回は来年かなー。
 * [@haya14busa](https://twitter.com/haya14busa/): 今回はひたすらもくもくして最低限の進捗はでてよさでした。次回とか余裕があればなにか発表とかもできたらなーと思います。
 * [@LeafCage](https://twitter.com/LeafCage/): 何度もお手洗いに行ってせわしなくて申し訳ありませんでした。VimConfまでに出来ると言ったけど、果たして間に合うのかなーアレ。
 * [@alarky1](https://twitter.com/alarky1/): もくもく集中できました。次回までにプラグイン作れるようになっておきたい
