@@ -33,3 +33,4 @@ Report
 
 * [example](http://example.com/url/)
 * [Osaka.vim #3に参加した話](http://lisia.hatenadiary.jp/entry/2014/10/26/120740)
+* [#OsakaVim #3 に行ってきた](http://alarky.hateblo.jp/entry/2014/10/26/002206)
