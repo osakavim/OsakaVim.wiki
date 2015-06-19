@@ -2,7 +2,7 @@
 -------
 
 * [本編](http://osaka-vim.connpass.com/event/15553/)
-* 懇親会 (準備中)
+* [懇親会](http://osaka-vim.connpass.com/event/16152/)
 
 参加者の声
 ---------
