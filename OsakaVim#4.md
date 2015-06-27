@@ -7,6 +7,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): example
+* [@LeafCage](https://twitter.com/LeafCage/): お疲れ様でした。動くところまでは進められませんでしたが、その手前まで進めることが出来ました。
 
 アンケート
 ----------
