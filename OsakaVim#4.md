@@ -8,7 +8,7 @@
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): example
 * [@LeafCage](https://twitter.com/LeafCage/): お疲れ様でした。動くところまでは進められませんでしたが、その手前まで進めることが出来ました。
-* [@kozo2](https://twitter.com/kozo2/): (特に運営したくださった)皆様、ありがとうございました。もくもく会drivenでないとできなかったであろうことができました。
+* [@kozo2](https://twitter.com/kozo2/): (特に運営してくださった)皆様、ありがとうございました。もくもく会drivenでないとできなかったであろうことができました。
 
 アンケート
 ----------
