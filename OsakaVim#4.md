@@ -21,3 +21,4 @@ Report
 
 * [example](http://example.com/hoge/2015/06/27/123456)
 * [Osaka.vim #4に参加してきた](http://massa8080.hatenablog.com/entry/2015/06/28/225258)
+* [Osaka.vim #4に参加しました](http://itchyny.hatenablog.com/entry/2015/06/27/210000)
