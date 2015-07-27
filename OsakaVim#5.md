@@ -1,7 +1,7 @@
 参加登録
 -------
 
-* [本編](http://osaka-vim.connpass.com/event/xxxxx/)
+* [本編](http://osaka-vim.connpass.com/event/18194/)
 
 参加者の声
 ---------
