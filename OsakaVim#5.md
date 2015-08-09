@@ -5,7 +5,7 @@
 
 参加者の声
 ---------
-* [@iyuuya](https://twitter.com/iyuuya/): example
+* [@iyuuya](https://twitter.com/iyuuya/): はてな、すごい。和式。
 
 Report
 ------
