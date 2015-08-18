@@ -6,6 +6,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya/): はてな、すごい。和式。
+* [@lisia__](https://twitter.com/lisia__/): 堀ごたつ、うちでも真似したい・・・！
 
 名言
 ----
