@@ -7,6 +7,7 @@
 ---------
 * [@lisia__](https://twitter.com/lisia__): NeoBundle卒業できました。 あと、やっぱり机は島にして正解だったかも！？
 * [@LeafCage](https://twitter.com/LeafCage): 今回も遅刻申し訳ございませんでした。次回は何か発表したいですね。
+* [@koturn](https://twitter.com/koturn): job難しい...。後輩育成楽しかったです！電源タップはやっぱり必要でしたねw
 
 名言
 ----
