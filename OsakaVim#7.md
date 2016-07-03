@@ -6,6 +6,7 @@
 参加者の声
 ---------
 * [@lisia__](https://twitter.com/lisia__): NeoBundle卒業できました。 あと、やっぱり机は島にして正解だったかも！？
+* [@LeafCage](https://twitter.com/LeafCage): 今回も遅刻申し訳ございませんでした。次回は何か発表したいですね。
 
 名言
 ----
