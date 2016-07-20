@@ -19,12 +19,3 @@
 |:-----|:----|
 | iyuuya | エディタに金払うとか甘えやろ |
 | didy_kithz | Haskell は初心者向け、Perl は上級者向け |
-LTなどで出てきたリンク
-----------------------
-
-* 
-
-Report
-------
-
-* [example](http://example.com/blog/12345) iyuuya
