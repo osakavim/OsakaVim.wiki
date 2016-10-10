@@ -11,6 +11,7 @@
 * [@maxmellon](https://twitter.com/mozi_kke): [async.vim](https://github.com/prabirshrestha/async.vim) のコードがjobの使い方すごく分かりやすかった
 * [@tasuten](https://twitter.com/tasuten): いい感じにもくもく出来ました。電源タップ持参者の方々感謝
 * [@ryunix](https://twitter.com/ryunix): 楽しかったです！もくもくし過ぎてお話できなかったのを反省しています...
+* [@thinca](https://twitter.com/thinca): quickrun.vim 0.7.0 のリリースなどをしました(整理してタグ打っただけ)。色々交流できてかなり良かった
 
 名言
 ----
