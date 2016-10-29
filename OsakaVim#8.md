@@ -8,6 +8,7 @@
 * [@iyuuya](https://twitter.com/iyuuya): 読書って結構疲れるんだねー
 * [@wakaba260yen](https://twitter.com/wakaba260yen/): 全然vim触らずにもくもくしてて申し訳ない感MAX
 * [@jakalada](https://twitter.com/jakalada): ひさしぶりにvimrcをいじいじできました
+* [@LeafCage](https://twitter.com/LeafCage): 次回こそは自己紹介に間に合うようにしたいです。あとLTもしたい。
 
 名言
 ----
