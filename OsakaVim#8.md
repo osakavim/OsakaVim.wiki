@@ -6,6 +6,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya): 読書って結構疲れるんだねー
+* [@wakaba260yen](https://twitter.com/wakaba260yen/): 全然vim触ってなくて申し訳ない感MAX
 
 名言
 ----
@@ -13,4 +14,4 @@
 | 名言 | 解説 |
 |:-----|:----|
 | iyuuya | 合コン100打ちゃ当たる |
-| wakaba260yen | 穴に火がついてからが本番 |
+| wakaba260yen | ケツに火がついてからが本番 |
