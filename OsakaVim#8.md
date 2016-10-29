@@ -6,7 +6,7 @@
 参加者の声
 ---------
 * [@iyuuya](https://twitter.com/iyuuya): 読書って結構疲れるんだねー
-* [@wakaba260yen](https://twitter.com/wakaba260yen/): 全然vim触ってなくて申し訳ない感MAX
+* [@wakaba260yen](https://twitter.com/wakaba260yen/): 全然vim触らずにもくもくしてて申し訳ない感MAX
 
 名言
 ----
