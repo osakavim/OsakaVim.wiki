@@ -9,6 +9,7 @@
 * [@wakaba260yen](https://twitter.com/wakaba260yen/): 全然vim触らずにもくもくしてて申し訳ない感MAX
 * [@jakalada](https://twitter.com/jakalada): ひさしぶりにvimrcをいじいじできました
 * [@LeafCage](https://twitter.com/LeafCage): 次回こそは自己紹介に間に合うようにしたいです。あとLTも
+* [@koturn](https://twitter.com/koturn): 電源タップが余るぐらい持参されていたのがよかったです。プラグインの改修したり、doc書いたりしてました。
 
 名言
 ----
