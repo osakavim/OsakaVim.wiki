@@ -5,7 +5,7 @@
 
 参加者の声
 ---------
-* [@iyuuya](https://twitter.com/iyuuya): ビーフシチューが美味しいところに行きます。
+* [@iyuuya](https://twitter.com/iyuuya): ビーフシチューが美味しいところに行きました。
 
 名言
 ----
