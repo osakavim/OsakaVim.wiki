@@ -12,4 +12,8 @@
 
 | 名言 | 解説 |
 |:-----|:----|
-| xxxx | xxxx |
+| D | Brain Fuck できるやつw |
+
+成果物
+------
+* https://github.com/sago35/yankrev.vim
