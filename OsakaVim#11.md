@@ -17,3 +17,4 @@
 成果物
 ------
 * https://github.com/iyuuya/denite-rails
+* [akiya64/init.vim](https://gist.github.com/akiya64/18aa518707e785408f5b20a6c3a0c1f4): GVimと同じようにNeoVimが使えるように修正して書き直しました。
