@@ -16,5 +16,5 @@
 
 成果物
 ------
-* hoge
+* (最近.vimrcに書いた設定の話 @koturn](https://koturn.github.io/Slide/OsakaVim012/OsakaVim012.html#/)
 * fuga
